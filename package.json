@@ -72,7 +72,7 @@
     "api:update": "api-extractor run --local"
   },
   "dependencies": {
-    "jsonata": "2.2.2",
+    "jsonata": "2.3.0",
     "sift": "17.1.4"
   },
   "devDependencies": {
